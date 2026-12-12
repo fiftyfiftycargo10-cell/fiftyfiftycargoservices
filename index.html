@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fifty Fifty Cargo Services</title>
+<meta name="claude:search" content="A one-page website for Fifty Fifty Cargo Services, in Bengali and English. Visitors read about air, sea and door-to-door cargo and send a shipment request form. Navy and orange design with a route illustration.">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2440;--orange:#f26a21;--bg:#f6f4ef;--card:#fff;--ink:#17202b;--mute:#5b6675;--line:#e3ded3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+a{color:inherit}
+h1,h2,h3{line-height:1.3}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);color:var(--navy);margin-bottom:28px}
+section{padding:64px 0;scroll-margin-top:64px}
+.btn{display:inline-block;border:0;border-radius:8px;padding:12px 22px;font:600 1rem 'Hind Siliguri',sans-serif;text-decoration:none;cursor:pointer;background:var(--orange);color:#fff}
+.btn.ghost{background:transparent;border:2px solid #ffffff80}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;height:64px}@media(max-width:420px){header .wrap{gap:8px;padding:0 12px}.logo{font-size:.9rem}}
+.logo{display:flex;align-items:center;font-weight:700;font-size:clamp(.95rem,4vw,1.25rem);margin-inline-end:auto;text-decoration:none;white-space:nowrap}
+.logo svg{flex:none;margin-inline-end:8px}.logo b{background:var(--orange);border-radius:6px;padding:2px 8px;margin-right:8px}
+nav{display:flex;gap:20px}nav a{text-decoration:none}
+#lang{width:auto;background:#0d2440;border:1px solid #ffffff70;color:#fff;border-radius:6px;padding:4px 12px;cursor:pointer;font:inherit}
+@media(max-width:720px){nav{display:none}}
+</style>
+<header><div class="wrap">
+<a class="logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#fff"/><path d="M36.4 163.6A90 90 0 0 1 163.6 36.4Z" fill="#f26a21"/><path d="M163.6 36.4A90 90 0 0 1 36.4 163.6Z" fill="#0d2440"/><path d="M36.4 163.6L163.6 36.4" stroke="#fff" stroke-width="10"/><g font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="52" text-anchor="middle"><text x="70" y="90" fill="#fff">50</text><text x="130" y="147" fill="#fff">50</text></g><circle cx="138" cy="62" r="21" fill="#fff"/><path transform="translate(138 62) rotate(-45) scale(.8)" d="M32 0c0-4-7-5-12-5L6-5-8-26h-8l7 21-16 1-7-9h-6l5 18-5 18h6l7-9 16 1-7 21h8L6 5h14c5 0 12-1 12-5z" fill="#0d2440"/></svg><span>Fifty Fifty Cargo Services</span></a>
+<nav><a href="#services" data-en="Services">সেবাসমূহ</a><a href="#how" data-en="How it works">কীভাবে কাজ করি</a><a href="#request" data-en="Contact">যোগাযোগ</a></nav>
+<select id="lang" aria-label="Language"><option value="bn">বাংলা</option><option value="en">English</option><option value="hi">हिन्दी</option><option value="ur">اردو</option><option value="ne">नेपाली</option><option value="ar">العربية</option></select>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2rem,5.5vw,3.3rem);margin-bottom:16px}
+.hero p{color:#c9d5e6;font-size:1.1rem;margin-bottom:28px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<div class="hero" id="top"><div class="wrap">
+<div>
+<h1 data-en="Cargo from the UAE to countries around the world">UAE থেকে বিশ্বের বিভিন্ন দেশে কার্গো সার্ভিস</h1>
+<p data-en="Special services to Bangladesh, India, Nepal and Pakistan. Door-to-door pickup from anywhere in the UAE.">বাংলাদেশ, ভারত, নেপাল ও পাকিস্তানে বিশেষ সার্ভিস। UAE-র যেকোনো জায়গা থেকে ডোর টু ডোর সংগ্রহ।</p>
+<div class="acts"><a class="btn" href="#request" data-en="Request a price">দাম জানতে অনুরোধ করুন</a><a class="btn ghost wa" href="#request" data-en="Message on WhatsApp">হোয়াটসঅ্যাপে মেসেজ দিন</a></div>
+</div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Cargo route by air and sea">
+<circle cx="200" cy="150" r="140" fill="#163457"/>
+<path d="M60 190 Q200 20 340 130" fill="none" stroke="#f26a21" stroke-width="3" stroke-dasharray="8 8"/>
+<circle cx="60" cy="190" r="9" fill="#fff"/><circle cx="340" cy="130" r="9" fill="#f26a21"/>
+<path transform="translate(194 80) rotate(8)" d="M32 0c0-4-7-5-12-5L6-5-8-26h-8l7 21-16 1-7-9h-6l5 18-5 18h6l7-9 16 1-7 21h8L6 5h14c5 0 12-1 12-5z" fill="#fff"/>
+<g transform="translate(105 195)"><path d="M0 30h190l-22 34H24z" fill="#fff"/><path fill="#f26a21" d="M30 6h38v22H30zM112 6h38v22h-38z"/><path fill="#6f93bd" d="M71 6h38v22H71zM50-18h38V4H50z"/><path fill="#c9d5e6" d="M91-18h38V4H91z"/></g>
+<path d="M75 270q16-10 32 0t32 0 32 0 32 0 32 0 32 0 32 0" fill="none" stroke="#6f93bd" stroke-width="3"/>
+</svg>
+</div></div>
+
+<style>.nf{display:block;margin-bottom:12px;filter:drop-shadow(0 1px 3px #0004)}</style>
+<section id="countries" style="padding-bottom:0"><div class="wrap">
+<h2 data-en="Our special services">আমাদের বিশেষ সার্ভিস</h2>
+<div class="grid">
+<div class="card"><svg class="nf" width="80" height="48" viewBox="0 0 100 60" role="img" aria-label="Flag of Bangladesh"><path fill="#006a4e" d="M0 0h100v60H0z"/><circle cx="45" cy="30" r="20" fill="#f42a41"/></svg><h3 data-en="Bangladesh">বাংলাদেশ</h3><p data-en="Special cargo service from the UAE to Bangladesh.">UAE থেকে বাংলাদেশে বিশেষ কার্গো সার্ভিস।</p></div>
+<div class="card"><svg class="nf" width="72" height="48" viewBox="0 0 90 60" role="img" aria-label="Flag of India"><path fill="#ff9933" d="M0 0h90v20H0z"/><path fill="#fff" d="M0 20h90v20H0z"/><path fill="#138808" d="M0 40h90v20H0z"/><g stroke="#000080" stroke-width=".7" fill="none"><circle cx="45" cy="30" r="9" stroke-width="1.4"/><path d="M45 30L53.60 30.00"/><path d="M45 30L53.31 32.23"/><path d="M45 30L52.45 34.30"/><path d="M45 30L51.08 36.08"/><path d="M45 30L49.30 37.45"/><path d="M45 30L47.23 38.31"/><path d="M45 30L45.00 38.60"/><path d="M45 30L42.77 38.31"/><path d="M45 30L40.70 37.45"/><path d="M45 30L38.92 36.08"/><path d="M45 30L37.55 34.30"/><path d="M45 30L36.69 32.23"/><path d="M45 30L36.40 30.00"/><path d="M45 30L36.69 27.77"/><path d="M45 30L37.55 25.70"/><path d="M45 30L38.92 23.92"/><path d="M45 30L40.70 22.55"/><path d="M45 30L42.77 21.69"/><path d="M45 30L45.00 21.40"/><path d="M45 30L47.23 21.69"/><path d="M45 30L49.30 22.55"/><path d="M45 30L51.08 23.92"/><path d="M45 30L52.45 25.70"/><path d="M45 30L53.31 27.77"/></g></svg><h3 data-en="India">ভারত</h3><p data-en="Special cargo service from the UAE to India.">UAE থেকে ভারতে বিশেষ কার্গো সার্ভিস।</p></div>
+<div class="card"><svg class="nf" width="40" height="48" viewBox="0 0 82 100" role="img" aria-label="Flag of Nepal"><path d="M3 3L76 49H32L76 97H3Z" fill="#dc143c" stroke="#003893" stroke-width="5"/><path d="M13 33a15 13 0 0 0 30 0a15 8 0 0 1-30 0z" fill="#fff"/><polygon points="28.00,27.00 29.72,30.84 33.66,29.34 32.16,33.28 36.00,35.00 32.16,36.72 33.66,40.66 29.72,39.16 28.00,43.00 26.28,39.16 22.34,40.66 23.84,36.72 20.00,35.00 23.84,33.28 22.34,29.34 26.28,30.84" fill="#fff"/><polygon points="25.00,58.00 27.07,64.27 32.00,59.88 30.66,66.34 37.12,65.00 32.73,69.93 39.00,72.00 32.73,74.07 37.12,79.00 30.66,77.66 32.00,84.12 27.07,79.73 25.00,86.00 22.93,79.73 18.00,84.12 19.34,77.66 12.88,79.00 17.27,74.07 11.00,72.00 17.27,69.93 12.88,65.00 19.34,66.34 18.00,59.88 22.93,64.27" fill="#fff"/></svg><h3 data-en="Nepal">নেপাল</h3><p data-en="Special cargo service from the UAE to Nepal.">UAE থেকে নেপালে বিশেষ কার্গো সার্ভিস।</p></div>
+<div class="card"><svg class="nf" width="72" height="48" viewBox="0 0 90 60" role="img" aria-label="Flag of Pakistan"><path fill="#01411c" d="M0 0h90v60H0z"/><path fill="#fff" d="M0 0h22.5v60H0z"/><circle cx="56" cy="30" r="18" fill="#fff"/><circle cx="60.5" cy="26" r="16.5" fill="#01411c"/><polygon points="69.95,15.05 67.67,19.58 71.24,23.18 66.23,22.41 63.90,26.91 63.09,21.91 58.09,21.10 62.59,18.77 61.82,13.76 65.42,17.33" fill="#fff"/></svg><h3 data-en="Pakistan">পাকিস্তান</h3><p data-en="Special cargo service from the UAE to Pakistan.">UAE থেকে পাকিস্তানে বিশেষ কার্গো সার্ভিস।</p></div>
+</div>
+</div></section>
+
+<style>
+.ban{margin-top:28px;background:#fff1f0;border:2px solid #c62828;border-radius:10px;padding:22px}
+.ban h3{color:#b71c1c;margin-bottom:10px}.ban ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.ban li{background:#fff;border:1px solid #c62828;border-radius:99px;padding:4px 16px;font-weight:600}
+</style>
+<section id="why" style="padding-bottom:0"><div class="wrap">
+<h2 data-en="Why send with us">কেন আমাদের মাধ্যমে পাঠাবেন</h2>
+<div class="grid">
+<div class="card"><h3 data-en="All over cargo">অল ওভার কার্গো</h3><p data-en="We send cargo to many countries. Ask us about your destination.">বিভিন্ন দেশে মালামাল পাঠানো হয়। আপনার গন্তব্য সম্পর্কে আমাদের জিজ্ঞেস করুন।</p></div>
+<div class="card"><h3 data-en="To the receiver’s door">প্রাপকের দরজা পর্যন্ত</h3><p data-en="Door-to-door delivery to the receiver’s address.">প্রাপকের ঠিকানায় ডোর টু ডোর ডেলিভারি।</p></div>
+<div class="card"><h3 data-en="Pickup across the UAE">পুরো UAE থেকে সংগ্রহ</h3><p data-en="We collect your goods from any place in the UAE.">UAE-তে যেকোনো জায়গা থেকে মালামাল সংগ্রহ করা হয়।</p></div>
+<div class="card"><h3 data-en="Customs clearance">কাস্টমস ক্লিয়ারেন্স</h3><p data-en="We arrange hassle-free customs clearance.">জটিলতামুক্ত কাস্টমস ক্লিয়ারেন্সের ব্যবস্থা।</p></div>
+<div class="card"><h3 data-en="Safe delivery">নিরাপদ ডেলিভারি</h3><p data-en="Your goods are assured of arriving safely.">নিরাপদে মালামাল পৌঁছানোর নিশ্চয়তা।</p></div>
+</div>
+<div class="ban"><h3 data-en="Please note: these items cannot be sent">বিঃ দ্রঃ এই জিনিসগুলো দেওয়া যাবে না</h3><ul><li data-en="Gold">স্বর্ণ</li><li data-en="Watches">ঘড়ি</li><li data-en="Mobile phones">মোবাইল</li><li data-en="Paint tins">রঙের টিন</li><li data-en="Gas cylinders">গ্যাস সিলিন্ডার</li><li data-en="Cigarettes">সিগারেট</li></ul></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:10px;padding:24px}
+.card h3{color:var(--navy);margin-bottom:8px}.card p{color:var(--mute)}
+</style>
+<section id="services"><div class="wrap">
+<h2 data-en="Our services">আমাদের সেবাসমূহ</h2>
+<div class="grid">
+<div class="card"><h3 data-en="Air cargo">এয়ার কার্গো</h3><p data-en="For urgent goods, documents and small parcels.">জরুরি মালামাল, ডকুমেন্ট ও ছোট পার্সেলের জন্য।</p></div>
+<div class="card"><h3 data-en="Sea cargo">সি কার্গো</h3><p data-en="An economical choice for heavy and bulk goods.">ভারী ও বেশি পরিমাণ মালের জন্য সাশ্রয়ী উপায়।</p></div>
+<div class="card"><h3 data-en="Door to door">ডোর-টু-ডোর</h3><p data-en="Pickup from your address and delivery to the receiver.">আপনার ঠিকানা থেকে সংগ্রহ করে প্রাপকের কাছে পৌঁছে দেওয়া।</p></div>
+<div class="card"><h3 data-en="Business shipments">ব্যবসায়িক চালান</h3><p data-en="Regular shipments for shops and traders, on agreed terms.">দোকান ও ব্যবসায়ীদের নিয়মিত চালান, চুক্তিভিত্তিক শর্তে।</p></div>
+</div></div></section>
+
+<style>
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px}
+.steps li{counter-increment:s;border-inline-start:3px dashed var(--orange);padding-inline-start:16px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700}
+.steps h3{margin:10px 0 4px}.steps p{color:var(--mute)}
+</style>
+<section id="how" style="background:#fff"><div class="wrap">
+<h2 data-en="How it works">কীভাবে কাজ করি</h2>
+<ol class="steps">
+<li><h3 data-en="Send a request">অনুরোধ পাঠান</h3><p data-en="Fill in the form with your shipment details.">ফর্মে আপনার মালের বিবরণ লিখুন।</p></li>
+<li><h3 data-en="We contact you">আমরা যোগাযোগ করব</h3><p data-en="We discuss the price and expected time.">দাম ও সম্ভাব্য সময় নিয়ে কথা বলব।</p></li>
+<li><h3 data-en="Agree the terms">চুক্তি করুন</h3><p data-en="Both sides confirm the terms in writing.">দুই পক্ষ লিখিতভাবে শর্ত নিশ্চিত করব।</p></li>
+<li><h3 data-en="Shipment">মাল পাঠানো</h3><p data-en="We collect, ship and deliver your goods.">মাল সংগ্রহ, পরিবহন ও ডেলিভারি।</p></li>
+</ol></div></section>
+
+<style>
+#request .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:32px;align-items:start}
+.info p{margin-bottom:12px;overflow-wrap:anywhere}.num strong{font-size:1.35rem;margin-right:8px}.num a{display:inline-block;border:1px solid var(--navy);border-radius:6px;padding:0 10px;margin-right:4px;text-decoration:none}
+.info .note{color:var(--mute);font-size:.95rem}
+form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:4px;font-weight:600;font-size:.95rem;min-width:0}
+input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfc9bc;border-radius:8px;background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.full{grid-column:1/-1}
+#status{grid-column:1/-1;font-weight:600}
+.hp{display:none}
+@media(max-width:800px){#request .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section id="request"><div class="wrap">
+<div class="info">
+<h2 data-en="Get in touch">যোগাযোগ করুন</h2>
+<p class="num"><strong dir="ltr">056 641 0029</strong> <a href="tel:+971566410029" data-en="Call">কল</a> <a href="https://wa.me/971566410029" target="_blank" rel="noopener">WhatsApp</a></p>
+<p class="num"><strong dir="ltr">054 426 2521</strong> <a href="tel:+971544262521" data-en="Call">কল</a> <a href="https://wa.me/971544262521" target="_blank" rel="noopener">WhatsApp</a></p>
+<p><strong data-en="Email">ইমেইল</strong>: <span id="cMail"></span></p>
+<p><strong data-en="Address">ঠিকানা</strong>: <span dir="ltr">Musaffah M-10, Near Laal Market, Abu Dhabi, UAE</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Laal+Market+Musaffah+M-10+Abu+Dhabi" target="_blank" rel="noopener" data-en="View on map">ম্যাপে দেখুন</a></p>
+<p class="note" data-en="Door-to-door service">ডোর টু ডোর সার্ভিস</p>
+</div>
+<form id="f">
+<label><span data-en="Your name">আপনার নাম</span><input name="name" required></label>
+<label><span data-en="Phone / WhatsApp">ফোন / হোয়াটসঅ্যাপ</span><input name="phone" type="tel" required></label>
+<label class="full"><span data-en="Email (optional)">ইমেইল (ঐচ্ছিক)</span><input name="email" type="email"></label>
+<label><span data-en="From">কোথা থেকে</span><input name="from" required></label>
+<label><span data-en="To">কোথায় যাবে</span><input name="to" required></label>
+<label><span data-en="Service">সেবার ধরন</span><select name="service">
+<option value="Air cargo" data-en="Air cargo">এয়ার কার্গো</option><option value="Sea cargo" data-en="Sea cargo">সি কার্গো</option><option value="Door to door" data-en="Door to door">ডোর-টু-ডোর</option><option value="Business" data-en="Business shipments">ব্যবসায়িক চালান</option></select></label>
+<label><span data-en="Approx. weight (kg)">আনুমানিক ওজন (কেজি)</span><input name="weight" type="number" min="0" step="any"></label>
+<label class="full"><span data-en="What are you sending?">কী পাঠাতে চান?</span><textarea name="details" rows="4" required></textarea></label>
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn full" data-en="Send request">অনুরোধ পাঠান</button>
+<div id="status" role="status"></div>
+</form>
+</div></section>
+
+<style>footer{background:var(--navy);color:#c9d5e6;text-align:center;padding:24px}</style>
+<footer>© 2026 Fifty Fifty Cargo Services</footer>
+
+<style>
+.chat{position:fixed;right:16px;bottom:16px;z-index:9;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.chat summary{list-style:none;cursor:pointer;background:#0b7a3b;color:#fff;font-weight:700;border-radius:99px;padding:14px 22px;box-shadow:0 4px 16px #0005}
+.chat summary::-webkit-details-marker{display:none}
+.panel{position:absolute;right:0;bottom:66px;width:260px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:0 8px 28px #0004;display:grid;gap:8px}
+.panel a{display:block;border:2px solid #0b7a3b;border-radius:8px;padding:8px 12px;text-decoration:none;color:#0b5c2d}
+footer{padding-bottom:96px!important}
+</style>
+<details class="chat"><summary>💬 <span data-en="Chat with us">আমাদের সাথে চ্যাট করুন</span></summary>
+<div class="panel"><strong data-en="Message us on WhatsApp">হোয়াটসঅ্যাপে মেসেজ দিন</strong>
+<a href="https://wa.me/971566410029?text=Hello%20Fifty%20Fifty%20Cargo%2C%20I%20want%20to%20send%20cargo." target="_blank" rel="noopener"><span data-en="Chat">চ্যাট</span> <b dir="ltr">056 641 0029</b></a>
+<a href="https://wa.me/971544262521?text=Hello%20Fifty%20Fifty%20Cargo%2C%20I%20want%20to%20send%20cargo." target="_blank" rel="noopener"><span data-en="Chat">চ্যাট</span> <b dir="ltr">054 426 2521</b></a>
+</div></details>
+
+<script>
+/* ===== আপনার তথ্য শুধু এই তিন লাইনে বসান ===== */
+const EMAIL    = "fiftyfiftycargo@hotmail.com";// যে ইমেইলে অনুরোধ আসবে
+const PHONE    = "+971 56 641 0029";// ফোন নম্বর
+const WHATSAPP = "971566410029";             // দেশের কোডসহ, + ও ফাঁকা ছাড়া
+/* ============================================= */
+const $=s=>document.querySelector(s), all=s=>document.querySelectorAll(s);
+const waOK=/^\d{8,15}$/.test(WHATSAPP), mailOK=!EMAIL.includes("example.com");
+$("#cMail").textContent=EMAIL;
+if(waOK) all(".wa").forEach(a=>{a.href="https://wa.me/"+WHATSAPP;a.target="_blank";a.rel="noopener"});
+const T={"hi":{"Services":"सेवाएँ","How it works":"हम कैसे काम करते हैं","Contact":"संपर्क","Cargo from the UAE to countries around the world":"UAE से दुनिया के कई देशों में कार्गो सेवा","Special services to Bangladesh, India, Nepal and Pakistan. Door-to-door pickup from anywhere in the UAE.":"बांग्लादेश, भारत, नेपाल और पाकिस्तान के लिए विशेष सेवा। UAE में कहीं से भी डोर-टू-डोर पिकअप।","Request a price":"रेट पूछें","Message on WhatsApp":"व्हाट्सऐप पर संदेश भेजें","Our special services":"हमारी विशेष सेवाएँ","Bangladesh":"बांग्लादेश","Special cargo service from the UAE to Bangladesh.":"UAE से बांग्लादेश के लिए विशेष कार्गो सेवा।","India":"भारत","Special cargo service from the UAE to India.":"UAE से भारत के लिए विशेष कार्गो सेवा।","Nepal":"नेपाल","Special cargo service from the UAE to Nepal.":"UAE से नेपाल के लिए विशेष कार्गो सेवा।","Pakistan":"पाकिस्तान","Special cargo service from the UAE to Pakistan.":"UAE से पाकिस्तान के लिए विशेष कार्गो सेवा।","Why send with us":"हमारे साथ क्यों भेजें","All over cargo":"ऑल ओवर कार्गो","We send cargo to many countries. Ask us about your destination.":"हम कई देशों में सामान भेजते हैं। अपने गंतव्य के बारे में हमसे पूछें।","To the receiver’s door":"पाने वाले के दरवाज़े तक","Door-to-door delivery to the receiver’s address.":"पाने वाले के पते पर डोर-टू-डोर डिलीवरी।","Pickup across the UAE":"पूरे UAE से पिकअप","We collect your goods from any place in the UAE.":"हम UAE में किसी भी जगह से आपका सामान लेते हैं।","Customs clearance":"कस्टम क्लीयरेंस","We arrange hassle-free customs clearance.":"हम झंझट-मुक्त कस्टम क्लीयरेंस की व्यवस्था करते हैं।","Safe delivery":"सुरक्षित डिलीवरी","Your goods are assured of arriving safely.":"आपका सामान सुरक्षित पहुँचने का भरोसा।","Please note: these items cannot be sent":"कृपया ध्यान दें: ये चीज़ें नहीं भेजी जा सकतीं","Gold":"सोना","Watches":"घड़ियाँ","Mobile phones":"मोबाइल फ़ोन","Paint tins":"पेंट के डिब्बे","Gas cylinders":"गैस सिलेंडर","Cigarettes":"सिगरेट","Our services":"हमारी सेवाएँ","Air cargo":"एयर कार्गो","For urgent goods, documents and small parcels.":"ज़रूरी सामान, दस्तावेज़ और छोटे पार्सल के लिए।","Sea cargo":"सी कार्गो","An economical choice for heavy and bulk goods.":"भारी और ज़्यादा सामान के लिए किफ़ायती विकल्प।","Door to door":"डोर-टू-डोर","Pickup from your address and delivery to the receiver.":"आपके पते से पिकअप और पाने वाले तक डिलीवरी।","Business shipments":"व्यापारिक शिपमेंट","Regular shipments for shops and traders, on agreed terms.":"दुकानदारों और व्यापारियों के लिए तय शर्तों पर नियमित शिपमेंट।","Send a request":"अनुरोध भेजें","Fill in the form with your shipment details.":"फ़ॉर्म में अपने सामान का विवरण भरें।","We contact you":"हम आपसे संपर्क करेंगे","We discuss the price and expected time.":"हम रेट और अनुमानित समय पर बात करेंगे।","Agree the terms":"शर्तें तय करें","Both sides confirm the terms in writing.":"दोनों पक्ष लिखित में शर्तों की पुष्टि करते हैं।","Shipment":"सामान भेजना","We collect, ship and deliver your goods.":"हम आपका सामान लेते, भेजते और पहुँचाते हैं।","Get in touch":"संपर्क करें","Call":"कॉल करें","Email":"ईमेल","Address":"पता","View on map":"नक्शे पर देखें","Door-to-door service":"डोर-टू-डोर सेवा","Your name":"आपका नाम","Phone / WhatsApp":"फ़ोन / व्हाट्सऐप","Email (optional)":"ईमेल (वैकल्पिक)","From":"कहाँ से","To":"कहाँ तक","Service":"सेवा","Approx. weight (kg)":"अनुमानित वज़न (किलो)","What are you sending?":"आप क्या भेज रहे हैं?","Send request":"अनुरोध भेजें","Chat with us":"हमसे चैट करें","Message us on WhatsApp":"हमें व्हाट्सऐप पर संदेश भेजें","Chat":"चैट","This form is not active yet. Please contact us by phone.":"यह फ़ॉर्म अभी चालू नहीं है। कृपया फ़ोन से संपर्क करें।","Sending…":"भेजा जा रहा है…","Thank you! Your request has been sent. We will contact you.":"धन्यवाद! आपका अनुरोध भेज दिया गया है। हम आपसे संपर्क करेंगे।","Could not send. Please reach us by phone or WhatsApp.":"भेजा नहीं जा सका। कृपया फ़ोन या व्हाट्सऐप पर संपर्क करें।"},"ur":{"Services":"خدمات","How it works":"ہم کیسے کام کرتے ہیں","Contact":"رابطہ","Cargo from the UAE to countries around the world":"UAE سے دنیا کے مختلف ممالک تک کارگو سروس","Special services to Bangladesh, India, Nepal and Pakistan. Door-to-door pickup from anywhere in the UAE.":"بنگلہ دیش، بھارت، نیپال اور پاکستان کے لیے خصوصی سروس۔ UAE میں کہیں سے بھی ڈور ٹو ڈور پک اپ۔","Request a price":"قیمت معلوم کریں","Message on WhatsApp":"واٹس ایپ پر پیغام بھیجیں","Our special services":"ہماری خصوصی خدمات","Bangladesh":"بنگلہ دیش","Special cargo service from the UAE to Bangladesh.":"UAE سے بنگلہ دیش کے لیے خصوصی کارگو سروس۔","India":"بھارت","Special cargo service from the UAE to India.":"UAE سے بھارت کے لیے خصوصی کارگو سروس۔","Nepal":"نیپال","Special cargo service from the UAE to Nepal.":"UAE سے نیپال کے لیے خصوصی کارگو سروس۔","Pakistan":"پاکستان","Special cargo service from the UAE to Pakistan.":"UAE سے پاکستان کے لیے خصوصی کارگو سروس۔","Why send with us":"ہمارے ذریعے کیوں بھیجیں","All over cargo":"آل اوور کارگو","We send cargo to many countries. Ask us about your destination.":"ہم کئی ممالک میں سامان بھیجتے ہیں۔ اپنی منزل کے بارے میں ہم سے پوچھیں۔","To the receiver’s door":"وصول کنندہ کے دروازے تک","Door-to-door delivery to the receiver’s address.":"وصول کنندہ کے پتے پر ڈور ٹو ڈور ڈیلیوری۔","Pickup across the UAE":"پورے UAE سے پک اپ","We collect your goods from any place in the UAE.":"ہم UAE میں کسی بھی جگہ سے آپ کا سامان وصول کرتے ہیں۔","Customs clearance":"کسٹم کلیئرنس","We arrange hassle-free customs clearance.":"ہم بغیر جھنجھٹ کسٹم کلیئرنس کا انتظام کرتے ہیں۔","Safe delivery":"محفوظ ڈیلیوری","Your goods are assured of arriving safely.":"آپ کا سامان محفوظ پہنچنے کی یقین دہانی۔","Please note: these items cannot be sent":"توجہ فرمائیں: یہ چیزیں نہیں بھیجی جا سکتیں","Gold":"سونا","Watches":"گھڑیاں","Mobile phones":"موبائل فون","Paint tins":"پینٹ کے ڈبے","Gas cylinders":"گیس سلنڈر","Cigarettes":"سگریٹ","Our services":"ہماری خدمات","Air cargo":"ایئر کارگو","For urgent goods, documents and small parcels.":"ضروری سامان، دستاویزات اور چھوٹے پارسل کے لیے۔","Sea cargo":"سی کارگو","An economical choice for heavy and bulk goods.":"بھاری اور زیادہ سامان کے لیے کم خرچ انتخاب۔","Door to door":"ڈور ٹو ڈور","Pickup from your address and delivery to the receiver.":"آپ کے پتے سے پک اپ اور وصول کنندہ تک ڈیلیوری۔","Business shipments":"کاروباری شپمنٹ","Regular shipments for shops and traders, on agreed terms.":"دکانداروں اور تاجروں کے لیے طے شدہ شرائط پر باقاعدہ شپمنٹ۔","Send a request":"درخواست بھیجیں","Fill in the form with your shipment details.":"فارم میں اپنے سامان کی تفصیل لکھیں۔","We contact you":"ہم آپ سے رابطہ کریں گے","We discuss the price and expected time.":"ہم قیمت اور متوقع وقت پر بات کریں گے۔","Agree the terms":"شرائط طے کریں","Both sides confirm the terms in writing.":"دونوں فریق تحریری طور پر شرائط کی تصدیق کرتے ہیں۔","Shipment":"سامان کی روانگی","We collect, ship and deliver your goods.":"ہم آپ کا سامان وصول کر کے بھیجتے اور پہنچاتے ہیں۔","Get in touch":"رابطہ کریں","Call":"کال کریں","Email":"ای میل","Address":"پتہ","View on map":"نقشے پر دیکھیں","Door-to-door service":"ڈور ٹو ڈور سروس","Your name":"آپ کا نام","Phone / WhatsApp":"فون / واٹس ایپ","Email (optional)":"ای میل (اختیاری)","From":"کہاں سے","To":"کہاں تک","Service":"سروس","Approx. weight (kg)":"اندازاً وزن (کلو)","What are you sending?":"آپ کیا بھیج رہے ہیں؟","Send request":"درخواست بھیجیں","Chat with us":"ہم سے چیٹ کریں","Message us on WhatsApp":"ہمیں واٹس ایپ پر پیغام بھیجیں","Chat":"چیٹ","This form is not active yet. Please contact us by phone.":"یہ فارم ابھی فعال نہیں ہے۔ براہ کرم فون پر رابطہ کریں۔","Sending…":"بھیجا جا رہا ہے…","Thank you! Your request has been sent. We will contact you.":"شکریہ! آپ کی درخواست بھیج دی گئی ہے۔ ہم آپ سے رابطہ کریں گے۔","Could not send. Please reach us by phone or WhatsApp.":"بھیجا نہیں جا سکا۔ براہ کرم فون یا واٹس ایپ پر رابطہ کریں۔"},"ne":{"Services":"सेवाहरू","How it works":"हामी कसरी काम गर्छौं","Contact":"सम्पर्क","Cargo from the UAE to countries around the world":"UAE बाट विश्वका विभिन्न देशमा कार्गो सेवा","Special services to Bangladesh, India, Nepal and Pakistan. Door-to-door pickup from anywhere in the UAE.":"बंगलादेश, भारत, नेपाल र पाकिस्तानका लागि विशेष सेवा। UAE को जुनसुकै ठाउँबाट डोर-टु-डोर पिकअप।","Request a price":"मूल्य सोध्नुहोस्","Message on WhatsApp":"ह्वाट्सएपमा सन्देश पठाउनुहोस्","Our special services":"हाम्रा विशेष सेवाहरू","Bangladesh":"बंगलादेश","Special cargo service from the UAE to Bangladesh.":"UAE बाट बंगलादेशका लागि विशेष कार्गो सेवा।","India":"भारत","Special cargo service from the UAE to India.":"UAE बाट भारतका लागि विशेष कार्गो सेवा।","Nepal":"नेपाल","Special cargo service from the UAE to Nepal.":"UAE बाट नेपालका लागि विशेष कार्गो सेवा।","Pakistan":"पाकिस्तान","Special cargo service from the UAE to Pakistan.":"UAE बाट पाकिस्तानका लागि विशेष कार्गो सेवा।","Why send with us":"हामीमार्फत किन पठाउने","All over cargo":"अल ओभर कार्गो","We send cargo to many countries. Ask us about your destination.":"हामी धेरै देशमा सामान पठाउँछौं। आफ्नो गन्तव्यबारे हामीलाई सोध्नुहोस्।","To the receiver’s door":"पाउनेको ढोकासम्म","Door-to-door delivery to the receiver’s address.":"पाउनेको ठेगानामा डोर-टु-डोर डेलिभरी।","Pickup across the UAE":"पूरै UAE बाट पिकअप","We collect your goods from any place in the UAE.":"हामी UAE को जुनसुकै ठाउँबाट तपाईंको सामान संकलन गर्छौं।","Customs clearance":"भन्सार क्लियरेन्स","We arrange hassle-free customs clearance.":"हामी झन्झटमुक्त भन्सार क्लियरेन्सको व्यवस्था गर्छौं।","Safe delivery":"सुरक्षित डेलिभरी","Your goods are assured of arriving safely.":"तपाईंको सामान सुरक्षित पुग्ने सुनिश्चितता।","Please note: these items cannot be sent":"ध्यान दिनुहोस्: यी सामान पठाउन मिल्दैन","Gold":"सुन","Watches":"घडी","Mobile phones":"मोबाइल फोन","Paint tins":"रङका टिन","Gas cylinders":"ग्यास सिलिन्डर","Cigarettes":"चुरोट","Our services":"हाम्रा सेवाहरू","Air cargo":"एयर कार्गो","For urgent goods, documents and small parcels.":"जरुरी सामान, कागजात र साना पार्सलका लागि।","Sea cargo":"सी कार्गो","An economical choice for heavy and bulk goods.":"गह्रौं र धेरै सामानका लागि किफायती विकल्प।","Door to door":"डोर-टु-डोर","Pickup from your address and delivery to the receiver.":"तपाईंको ठेगानाबाट पिकअप र पाउनेसम्म डेलिभरी।","Business shipments":"व्यापारिक ढुवानी","Regular shipments for shops and traders, on agreed terms.":"पसल र व्यापारीका लागि सहमत सर्तमा नियमित ढुवानी।","Send a request":"अनुरोध पठाउनुहोस्","Fill in the form with your shipment details.":"फारममा आफ्नो सामानको विवरण भर्नुहोस्।","We contact you":"हामी सम्पर्क गर्नेछौं","We discuss the price and expected time.":"हामी मूल्य र अनुमानित समयबारे कुरा गर्नेछौं।","Agree the terms":"सर्तमा सहमति","Both sides confirm the terms in writing.":"दुवै पक्षले लिखित रूपमा सर्त पुष्टि गर्छन्।","Shipment":"सामान पठाउने","We collect, ship and deliver your goods.":"हामी सामान संकलन, ढुवानी र डेलिभरी गर्छौं।","Get in touch":"सम्पर्क गर्नुहोस्","Call":"कल गर्नुहोस्","Email":"इमेल","Address":"ठेगाना","View on map":"नक्सामा हेर्नुहोस्","Door-to-door service":"डोर-टु-डोर सेवा","Your name":"तपाईंको नाम","Phone / WhatsApp":"फोन / ह्वाट्सएप","Email (optional)":"इमेल (ऐच्छिक)","From":"कहाँबाट","To":"कहाँसम्म","Service":"सेवा","Approx. weight (kg)":"अनुमानित तौल (केजी)","What are you sending?":"तपाईं के पठाउँदै हुनुहुन्छ?","Send request":"अनुरोध पठाउनुहोस्","Chat with us":"हामीसँग च्याट गर्नुहोस्","Message us on WhatsApp":"हामीलाई ह्वाट्सएपमा सन्देश पठाउनुहोस्","Chat":"च्याट","This form is not active yet. Please contact us by phone.":"यो फारम अहिले सक्रिय छैन। कृपया फोनबाट सम्पर्क गर्नुहोस्।","Sending…":"पठाउँदै…","Thank you! Your request has been sent. We will contact you.":"धन्यवाद! तपाईंको अनुरोध पठाइयो। हामी सम्पर्क गर्नेछौं।","Could not send. Please reach us by phone or WhatsApp.":"पठाउन सकिएन। कृपया फोन वा ह्वाट्सएपमा सम्पर्क गर्नुहोस्।"},"ar":{"Services":"خدماتنا","How it works":"طريقة عملنا","Contact":"اتصل بنا","Cargo from the UAE to countries around the world":"خدمة شحن من الإمارات إلى دول العالم","Special services to Bangladesh, India, Nepal and Pakistan. Door-to-door pickup from anywhere in the UAE.":"خدمة خاصة إلى بنغلاديش والهند ونيبال وباكستان. استلام من الباب في أي مكان في الإمارات.","Request a price":"اطلب السعر","Message on WhatsApp":"راسلنا على واتساب","Our special services":"خدماتنا الخاصة","Bangladesh":"بنغلاديش","Special cargo service from the UAE to Bangladesh.":"خدمة شحن خاصة من الإمارات إلى بنغلاديش.","India":"الهند","Special cargo service from the UAE to India.":"خدمة شحن خاصة من الإمارات إلى الهند.","Nepal":"نيبال","Special cargo service from the UAE to Nepal.":"خدمة شحن خاصة من الإمارات إلى نيبال.","Pakistan":"باكستان","Special cargo service from the UAE to Pakistan.":"خدمة شحن خاصة من الإمارات إلى باكستان.","Why send with us":"لماذا تشحن معنا","All over cargo":"شحن إلى كل مكان","We send cargo to many countries. Ask us about your destination.":"نشحن البضائع إلى دول كثيرة. اسألنا عن وجهتك.","To the receiver’s door":"حتى باب المستلم","Door-to-door delivery to the receiver’s address.":"توصيل من الباب إلى الباب إلى عنوان المستلم.","Pickup across the UAE":"استلام من جميع أنحاء الإمارات","We collect your goods from any place in the UAE.":"نستلم بضائعك من أي مكان في الإمارات.","Customs clearance":"التخليص الجمركي","We arrange hassle-free customs clearance.":"نرتب التخليص الجمركي دون تعقيدات.","Safe delivery":"توصيل آمن","Your goods are assured of arriving safely.":"نضمن وصول بضائعك بأمان.","Please note: these items cannot be sent":"تنبيه: لا يمكن شحن هذه المواد","Gold":"الذهب","Watches":"الساعات","Mobile phones":"الهواتف المحمولة","Paint tins":"علب الدهان","Gas cylinders":"أسطوانات الغاز","Cigarettes":"السجائر","Our services":"الخدمات","Air cargo":"الشحن الجوي","For urgent goods, documents and small parcels.":"للبضائع العاجلة والمستندات والطرود الصغيرة.","Sea cargo":"الشحن البحري","An economical choice for heavy and bulk goods.":"خيار اقتصادي للبضائع الثقيلة والكبيرة.","Door to door":"من الباب إلى الباب","Pickup from your address and delivery to the receiver.":"نستلم من عنوانك ونوصل إلى المستلم.","Business shipments":"شحنات تجارية","Regular shipments for shops and traders, on agreed terms.":"شحنات منتظمة للمحلات والتجار بشروط متفق عليها.","Send a request":"أرسل طلبك","Fill in the form with your shipment details.":"املأ النموذج بتفاصيل شحنتك.","We contact you":"نتواصل معك","We discuss the price and expected time.":"نناقش السعر والمدة المتوقعة.","Agree the terms":"الاتفاق على الشروط","Both sides confirm the terms in writing.":"يؤكد الطرفان الشروط كتابةً.","Shipment":"الشحن","We collect, ship and deliver your goods.":"نستلم بضائعك ونشحنها ونوصلها.","Get in touch":"تواصل معنا","Call":"اتصال","Email":"البريد الإلكتروني","Address":"العنوان","View on map":"عرض على الخريطة","Door-to-door service":"خدمة من الباب إلى الباب","Your name":"اسمك","Phone / WhatsApp":"الهاتف / واتساب","Email (optional)":"البريد الإلكتروني (اختياري)","From":"من","To":"إلى","Service":"نوع الخدمة","Approx. weight (kg)":"الوزن التقريبي (كجم)","What are you sending?":"ماذا تريد أن ترسل؟","Send request":"إرسال الطلب","Chat with us":"دردش معنا","Message us on WhatsApp":"راسلنا على واتساب","Chat":"دردشة","This form is not active yet. Please contact us by phone.":"النموذج غير مفعّل بعد. يرجى التواصل معنا بالهاتف.","Sending…":"جارٍ الإرسال…","Thank you! Your request has been sent. We will contact you.":"شكراً! تم إرسال طلبك. سنتواصل معك.","Could not send. Please reach us by phone or WhatsApp.":"تعذّر الإرسال. يرجى التواصل بالهاتف أو واتساب."}};
+let lang="bn";
+const tr=(bn,e)=>lang==="bn"?bn:lang==="en"?e:T[lang][e];
+all("[data-en]").forEach(e=>e.dataset.bn=e.textContent);
+function setLang(l){lang=(l==="en"||T[l])?l:"bn";
+  all("[data-en]").forEach(e=>e.textContent=tr(e.dataset.bn,e.dataset.en));
+  document.documentElement.lang=lang;document.documentElement.dir=(lang==="ur"||lang==="ar")?"rtl":"ltr";
+  $("#lang").value=lang;$("#status").textContent="";try{localStorage.setItem("lang",lang)}catch(e){}}
+$("#lang").onchange=ev=>setLang(ev.target.value);
+try{const l=localStorage.getItem("lang");if(l)setLang(l)}catch(e){}
+$("#f").addEventListener("submit",async ev=>{
+  ev.preventDefault();
+  const form=ev.target, st=$("#status"), btn=form.querySelector("button"), say=(b,e)=>st.textContent=tr(b,e);
+  if(!mailOK) return say("ফর্মটি এখনো চালু হয়নি। অনুগ্রহ করে ফোনে যোগাযোগ করুন।","This form is not active yet. Please contact us by phone.");
+  btn.disabled=true; say("পাঠানো হচ্ছে…","Sending…");
+  const data=Object.fromEntries(new FormData(form));
+  data._subject="নতুন কার্গো অনুরোধ: "+data.name; data._template="table";
+  try{
+    const r=await fetch("https://formsubmit.co/ajax/"+encodeURIComponent(EMAIL),{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
+    const j=await r.json();
+    if(!r.ok||String(j.success)!=="true") throw 0;
+    form.reset(); say("ধন্যবাদ! আপনার অনুরোধ পাঠানো হয়েছে। আমরা যোগাযোগ করব।","Thank you! Your request has been sent. We will contact you.");
+  }catch(e){ say("পাঠানো যায়নি। অনুগ্রহ করে ফোন বা হোয়াটসঅ্যাপে জানান।","Could not send. Please reach us by phone or WhatsApp."); }
+  btn.disabled=false;
+});
+</script>
+</body>
+</html>
